@@ -2,7 +2,7 @@
 
 Scan objects in 3D with DepthMap, map rooms with DepthHouse and measure motion with DepthMotion.
 
-[Download LiDaR Tools 1.4.0 for iPhone and iPad](https://nithi.land/assets/downloads/ipad-apps/LiDaR-Tools-1.4.0.ipa) · [Installation guide](https://nithi.land/projects/lidar-tools-for-ipad/install/) · [VirusTotal report for 1.4.0](https://www.virustotal.com/gui/file/750b9bc5577fff1c90154b9c9eeb0ec8819bbdfb1c3c11fbf8364bf08fdae819?nocache=1) · [All releases](https://github.com/nithilanvivek/lidar-tools-releases/releases)
+[Download LiDaR Tools 1.4.1 for iPhone and iPad](https://nithi.land/assets/downloads/ipad-apps/LiDaR-Tools-1.4.1.ipa) · [Installation guide](https://nithi.land/projects/lidar-tools-for-ipad/install/) · [VirusTotal report for 1.4.1](https://www.virustotal.com/gui/file/6546c4c120a6a4ce310e92695428a284c464fb615ab21c0c199b7f4215fe40ba?nocache=1) · [All releases](https://github.com/nithilanvivek/lidar-tools-releases/releases)
 
 The universal IPA requires iOS 17 or iPadOS 17 or later. Live capture needs a rear LiDAR scanner. Use Sideloadly on a Mac or Windows computer to sign the IPA before installation.
 
@@ -27,4 +27,4 @@ The universal IPA requires iOS 17 or iPadOS 17 or later. Live capture needs a re
 
 [Apple’s iPhone model guide](https://support.apple.com/en-us/108044) · [iPad Pro compatibility table](https://nithi.land/projects/lidar-tools-for-ipad/#compatible-ipads)
 
-[Version 1.3.0](https://github.com/nithilanvivek/lidar-tools-releases/releases/tag/v1.3.0) remains available for iPhone and iPad. Version 1.1.0 remains available for iPad in the [release archive](https://github.com/nithilanvivek/lidar-tools-releases/releases/tag/v1.1.0).
+Previous universal versions [1.4.0](https://github.com/nithilanvivek/lidar-tools-releases/releases/tag/v1.4.0) and [1.3.0](https://github.com/nithilanvivek/lidar-tools-releases/releases/tag/v1.3.0) remain available. [Version 1.1.0](https://github.com/nithilanvivek/lidar-tools-releases/releases/tag/v1.1.0) is for iPad only.
